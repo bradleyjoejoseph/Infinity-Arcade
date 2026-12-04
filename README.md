@@ -25,7 +25,7 @@ Infinite Spinner is a game that you can earn money in it uses python and flask a
 Arcade mathematicians is a times table game that you can not earn money in. It is a game that you can play for fun. The times table appears on the screen and you must type in the right answer and it will add to your correct answer number and for wrong answer it will add to your wrong answers number. The idea for this games came from a game played in primary school by small kids called [Times Table Rockstars](https://ttrockstars.com/).
 
 ## **Blackjack**
-Blackjack is a very popular casino game. In our version you are not able to double your bets in the middle of the game, and gettings 5 cards is not an instant blackjack, the aim is to get 21, if you exceed 21 you lose. If you stand the dealer will draw until they exceed or reach 17. If the dealer has more than you after you stand then you lose, if the dealer hits 21 you lose, if you both have the same number you must hit then stand if you have not exceeded 21 by then.
+Blackjack is a very popular casino game. In my version you are not able to double your bets in the middle of the game, and gettings 5 cards is not an instant blackjack, the aim is to get 21, if you exceed 21 you lose. If you stand the dealer will draw until they exceed or reach 17. If the dealer has more than you after you stand then you lose, if the dealer hits 21 you lose, if you both have the same number you must hit then stand if you have not exceeded 21 by then.
 
 ## **Aim Trainer**
 Aim Trainer is a game that you can not earn money in, but you can click targets and add more choose the size of them, choose the radius of them. This game can be used to practice your aim for other games that are FPS's or other shooting games.
